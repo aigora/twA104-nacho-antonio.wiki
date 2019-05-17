@@ -1,8 +1,8 @@
 Welcome to the twA104-nacho-antonio wiki! (Imágenes correspondientes al trabajo residen en el pdf colgado).
 TRABAJO INFORMATICA:
 CRUCE DE SEMÁFOROS
-Antonio Casado Hierro (53871)
-Ignacio de Benito Gómez (53908)
+Antonio Casado Hierro
+Ignacio de Benito Gómez
 Objetivo del proyecto: en nuestro proyecto trataremos de
 mejorar la circulación tanto de vehículos como peatones en una
 vía de dos carriles cada uno en un sentido. Para ello
